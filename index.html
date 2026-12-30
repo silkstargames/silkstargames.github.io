@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silkstar Games</title>
+<meta name="description" content="Silkstar Games is an independent studio from Uzbekistan making Jewels Awaken, a match 3 puzzle game for Android.">
+<meta name="theme-color" content="#1b1140">
+<meta property="og:title" content="Silkstar Games">
+<meta property="og:description" content="An independent studio from Uzbekistan. Our first game is Jewels Awaken.">
+<meta property="og:image" content="https://silkstargames.github.io/img/jewels-awaken.jpg">
+<link rel="icon" href="star.svg" type="image/svg+xml">
+<style>
+  @font-face { font-family: "Lilita One"; src: url(fonts/LilitaOne-Regular.ttf) format("truetype"); font-display: swap; }
+  :root { --night: #1b1140; --dusk: #2c1c61; --mist: #cfc4f0; --white: #fbf8ff; --gold: #ffc94d; --edge: clamp(1.25rem, 5vw, 4rem); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--night); color: var(--mist); font: 1.0625rem/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+  img { display: block; max-width: 100%; height: auto; }
+  h1, h2, .name { font-family: "Lilita One", system-ui, sans-serif; font-weight: 400; color: var(--white); margin: 0; }
+  h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.15; text-wrap: balance; }
+  p { margin: 0; max-width: 60ch; text-wrap: pretty; }
+  a { color: var(--gold); text-underline-offset: .2em; }
+  a:focus-visible, .shots:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-radius: 4px; }
+  .wrap { max-width: 68rem; margin-inline: auto; padding-inline: var(--edge); }
+
+  header { display: flex; align-items: center; gap: .7rem; padding-block: 1.4rem; }
+  header img { width: 2.4rem; }
+  .name { font-size: 1.45rem; }
+
+  .hero img { width: 100%; border-radius: 20px; }
+  .about { display: grid; gap: 1.25rem 3rem; padding-block: 2.5rem 3.5rem; }
+  .soon { color: var(--gold); font-weight: 600; margin-top: 1rem; }
+  @media (min-width: 48rem) { .about { grid-template-columns: 5fr 6fr; align-items: start; } }
+
+  .shots { --side: max(var(--edge), (100% - 68rem) / 2 + var(--edge)); display: flex; gap: 1rem; margin: 0; padding: 0 var(--side) 1rem; list-style: none;
+           overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: var(--side); scrollbar-color: #6a52b8 transparent; }
+  .shots li { flex: 0 0 min(62vw, 15.5rem); scroll-snap-align: start; }
+  .shots img { width: 100%; border-radius: 14px; }
+
+  .studio { background: var(--dusk); margin-top: 3.5rem; padding-block: 3.5rem; }
+  .studio .wrap { display: grid; gap: 1.5rem 3rem; }
+  @media (min-width: 48rem) { .studio .wrap { grid-template-columns: 5fr 6fr; } }
+  .studio p + p { margin-top: 1rem; }
+  footer { padding-block: 1.6rem 2.4rem; display: flex; flex-wrap: wrap; gap: .5rem 2rem; font-size: .95rem; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <img src="star.svg" alt="" width="64" height="64">
+  <span class="name">Silkstar Games</span>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1 class="hero"><img src="img/jewels-awaken.jpg" alt="Jewels Awaken" width="1024" height="500" fetchpriority="high"></h1>
+    <section class="about">
+      <h2>Match crystals and wake the lost stars</h2>
+      <div>
+        <p>The lights of the Crystal Palace have gone out. Help Lumi the fox bring the stars home, one puzzle at a time, and rebuild the palace piece by piece.</p>
+        <p class="soon">Coming soon to Google Play</p>
+      </div>
+    </section>
+  </div>
+
+  <ul class="shots" tabindex="0" aria-label="Screenshots of Jewels Awaken">
+    <li><img src="img/1.jpg" alt="A rocket and a bomb clearing crystals on the board" width="540" height="960"></li>
+    <li><img src="img/2.jpg" alt="The Crystal Palace, partly rebuilt" width="540" height="960"></li>
+    <li><img src="img/3.jpg" alt="Lumi the fox saying hello in front of the palace" width="540" height="960" loading="lazy"></li>
+    <li><img src="img/4.jpg" alt="A level with crates, ice and chains" width="540" height="960" loading="lazy"></li>
+    <li><img src="img/5.jpg" alt="A Black Star combined with a rocket" width="540" height="960" loading="lazy"></li>
+    <li><img src="img/6.jpg" alt="A star chest being opened" width="540" height="960" loading="lazy"></li>
+  </ul>
+
+  <section class="studio">
+    <div class="wrap">
+      <h2>A small studio from Uzbekistan</h2>
+      <div>
+        <p>Our name joins the Silk Road, which ran through our home, with the stars that guided its travellers. Jewels Awaken is our first game.</p>
+        <p>Question, idea or a problem in the game? Write to <a href="mailto:supportjewelsawaken@gmail.com">supportjewelsawaken@gmail.com</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Silkstar Games</span>
+  <a href="jewels-awaken/privacy/">Jewels Awaken privacy policy</a>
+</footer>
+</body>
+</html>
